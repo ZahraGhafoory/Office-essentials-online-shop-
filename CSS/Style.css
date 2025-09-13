@@ -1,0 +1,27 @@
+/* style.css */
+
+body {
+    background-color: #f8f9fa;
+  }
+  .body{
+      background-color: rgba(127, 151, 179, 0.794);
+  }
+  
+  .card img {
+    height: 200px;
+    object-fit: contain;
+  }
+  
+  #cart-items .cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  
+  .badge {
+    font-size: 0.9rem;
+  }
+.search-bar{
+    width: 100px;
+}  
